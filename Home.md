@@ -1,4 +1,4 @@
-# CS 스터디 with 영주 & 상명 ~
+# CS 스터디 with 영주 & 상명 
 
 ## ⚙Rule
 
